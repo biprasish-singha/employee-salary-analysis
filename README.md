@@ -45,11 +45,3 @@ Data Science Salaries Dataset from Kaggle.
 - Employment type and company size are associated.
 - Remote work has a weak relationship with salary.
 
----
-
-## Repository Structure
-
-- notebooks/
-- data/
-- images/
-
